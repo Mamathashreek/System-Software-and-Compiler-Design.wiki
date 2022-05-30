@@ -1,0 +1,3 @@
+COMPILER:The compiler is software that converts a program written in a high-level language (Source Language) to low-level language (Object/Target/Machine Language). 
+Language processing systems (using Compiler) :
+We know a computer is a logical assembly of Software and Hardware. The hardware knows a language, that is hard for us to grasp, consequently, we tend to write programs in a high-level language, that is much less complicated for us to comprehend and maintain in thoughts. Now, these programs go through a series of transformations so that they can readily be used by machines. This is where language procedure systems come in handy. 
